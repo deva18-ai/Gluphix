@@ -1,0 +1,47 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# ── Node ──────────────────────────────────────────────────────────────────────
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# ── Generated media (auto-cleaned; not committed) ─────────────────────────────
+uploads/*
+outputs/*
+!uploads/.gitkeep
+!outputs/.gitkeep
+
+# ── Original script temp files ────────────────────────────────────────────────
+temp_live_audio.wav
+temp_ascii_silent.mp4
+ascii_eyes_final.mp4
+
+# ── Video / audio source files (too large for git) ────────────────────────────
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wav
+
+# ── Environment ───────────────────────────────────────────────────────────────
+.env
+*.env.local
+
+# ── Editor ────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
